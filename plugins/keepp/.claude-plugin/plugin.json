@@ -2,13 +2,17 @@
   "name": "keepp",
   "displayName": "Keepp",
   "description": "Build a small business website or link-in-bio page with Keepp by asking Claude, at keepp.link/yourname or your own domain: sell with Stripe checkout, take bookings, collect leads with forms and set up chat. Connects the Keepp MCP server, plus a skill for the HTTP API.",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "author": {
     "name": "Thinslate Labs LLC",
     "url": "https://keepp.link"
   },
   "homepage": "https://keepp.link/developers",
   "privacyPolicyUrl": "https://keepp.link/privacy",
+  "supportUrl": "https://keepp.link/contact",
+  "documentationUrl": "https://keepp.link/developers",
+  "termsOfServiceUrl": "https://keepp.link/terms",
+  "repository": "https://github.com/thinslatelabs/keepp-skill",
   "license": "MIT",
   "keywords": [
     "keepp",
