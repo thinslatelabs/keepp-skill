@@ -2,7 +2,7 @@
   "name": "keepp",
   "description": "Keepp for Claude Code. Keepp is a website and link-in-bio builder for creators and small businesses; build your site, store, bookings and chat from Claude, on keepp.link or your own domain.",
   "owner": {
-    "name": "ThinSlate Labs",
+    "name": "Thinslate Labs LLC",
     "url": "https://keepp.link"
   },
   "plugins": [
