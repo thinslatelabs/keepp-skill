@@ -1,5 +1,7 @@
 # Keepp for AI agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thinslatelabs-keepp-skill-06d9a203/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thinslatelabs-keepp-skill-06d9a203)
+
 **[Keepp](https://keepp.link)** is a website and link-in-bio builder for creators and small businesses: one page at keepp.link/yourname or your own domain, with a store with Stripe checkout, bookings, forms, chat and your links. Products, bookings, articles and forms each open as their own page in the site menu, so it works as a whole website. Free to start.
 
 This repo lets you build and run that page from an AI app or your own code: the blocks a page is made of, the copy, the theme, products and bookings, payments through Stripe, and chat.
